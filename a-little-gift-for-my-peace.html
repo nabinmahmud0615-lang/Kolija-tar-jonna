@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f5">
+<title>A Little Gift for My Peace</title>
+<style>
+:root{--pink:#ff6f9f;--deep:#b51f55;--cream:#fff8f7;--rose:#e94d79}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;color:#71364a;background:radial-gradient(circle at 15% 15%,#ffe0eb 0 2px,transparent 3px),linear-gradient(145deg,#fff4f7,#ffe4ec 52%,#fff8f0);overflow-x:hidden}
+main{width:min(92%,620px);margin:0 auto;padding:34px 0 50px;text-align:center}
+.kicker{letter-spacing:2px;text-transform:uppercase;font-size:11px;color:#bd5276;font-weight:700}
+h1{font-family:Georgia,serif;font-size:clamp(34px,8vw,52px);line-height:1.05;color:#a92e59;margin:12px 0}
+.sub{font-size:15px;line-height:1.8;color:#86536a}
+.gift-wrap{margin:30px auto 18px;max-width:280px}
+.gift{border:0;background:none;cursor:pointer;display:block;margin:auto;animation:bob 2.4s ease-in-out infinite;filter:drop-shadow(0 12px 12px #c45b7b35)}
+.gift .box{width:170px;height:125px;background:linear-gradient(135deg,#ff8eb2,#e64d83);border-radius:12px 12px 20px 20px;position:relative;margin:30px auto 0}
+.gift .lid{width:190px;height:38px;background:linear-gradient(135deg,#ffb0c8,#f36b98);border-radius:10px;position:absolute;top:-22px;left:-10px;transition:.6s}
+.gift .ribbon{position:absolute;left:68px;top:0;width:34px;height:125px;background:#ffe7a8}
+.gift .bow{position:absolute;top:-52px;left:61px;width:48px;height:34px;border:10px solid #ffe7a8;border-radius:50% 50% 10% 50%;transform:rotate(-25deg)}
+.gift .bow:after{content:"";position:absolute;width:48px;height:34px;border:10px solid #ffe7a8;border-radius:50% 50% 50% 10%;left:19px;top:-7px;transform:rotate(50deg)}
+.gift.open .lid{transform:translateY(-65px) rotate(-12deg);opacity:0}
+.hint{font-size:13px;color:#ad5474}
+.content{display:none;background:#ffffffc9;border:1px solid #ffd1df;border-radius:24px;padding:25px 20px;margin-top:24px;box-shadow:0 14px 40px #b74d7020;animation:rise .7s ease}
+.content.show{display:block}
+.teddy{font-size:68px;animation:bob 2s infinite}
+h2{font-family:Georgia,serif;color:#ad315e;font-size:28px;margin:8px 0}
+.note{font-size:16px;line-height:2;color:#714356}
+.roses{font-size:25px;letter-spacing:6px;margin:18px 0}
+button.small{border:0;border-radius:999px;background:#b93665;color:white;padding:12px 20px;font-size:14px;margin-top:10px;box-shadow:0 7px 16px #b9366530}
+.footer{font-size:12px;color:#a66a7f;margin-top:24px}
+.heart{position:fixed;bottom:-30px;pointer-events:none;animation:float 7s linear forwards;opacity:.7}
+@keyframes bob{50%{transform:translateY(-9px) rotate(2deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes float{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">a tiny surprise, made with care</div>
+  <h1>A Little Gift<br>for My Peace 🌷</h1>
+  <p class="sub">আজকের ব্যস্ততা আর মন খারাপের মাঝে<br>তোমার জন্য ছোট্ট একটা হাসির উপহার।</p>
+  <div class="gift-wrap">
+    <button class="gift" id="gift" aria-label="Open the gift">
+      <div class="box"><div class="ribbon"></div><div class="lid"></div><div class="bow"></div></div>
+    </button>
+    <div class="hint" id="hint">🎀 গিফট বক্সে আলতো করে ট্যাপ করো</div>
+  </div>
+  <section class="content" id="content">
+    <div class="teddy">🧸</div>
+    <h2>এই যে আমার পাখি! 💗</h2>
+    <div class="roses">🌹 🌷 🌹</div>
+    <p class="note">
+      তোমার মুখের হাসিটা খুব সুন্দর।<br>
+      তাই মন খারাপ হলে মনে রেখো—<br>
+      আজকের দিনটা একটু কঠিন হলেও,<br>
+      তোমার জন্য সুন্দর মুহূর্ত অপেক্ষা করছে।<br><br>
+      নিজের যত্ন নিও, সময়মতো খেয়ো,<br>
+      আর প্রয়োজন হলে বিশ্রাম নিতে ভুলো না।<br>
+      দূরে থেকেও তোমার জন্য রইল<br>
+      একটুখানি আদর, অনেকটা শুভকামনা। ❤️
+    </p>
+    <div class="roses">🌸 🌹 🌸</div>
+    <p class="note"><b>তুমি হাসলে, দিনটাও সুন্দর লাগে।</b></p>
+    <button class="small" id="more">আরেকটু হাসবে? 😊</button>
+    <p id="extra" class="note" style="display:none">একটা টেডি তোমার কাছে পাঠালাম… 📦🧸<br>ডেলিভারি চার্জ: একটুখানি হাসি! 😄</p>
+  </section>
+  <div class="footer">Made with a little care ♡</div>
+</main>
+<script>
+const gift=document.getElementById('gift'), content=document.getElementById('content');
+gift.addEventListener('click',()=>{gift.classList.add('open');content.classList.add('show');document.getElementById('hint').textContent='তোমার জন্য ছোট্ট একটা চিঠি 💌';for(let i=0;i<18;i++){setTimeout(()=>{const h=document.createElement('span');h.className='heart';h.textContent=['💗','🌸','✨','🌹'][i%4];h.style.left=(Math.random()*100)+'vw';h.style.fontSize=(16+Math.random()*18)+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),7200)},i*90)}});
+document.getElementById('more').addEventListener('click',()=>{document.getElementById('extra').style.display='block'});
+</script>
+</body>
+</html>
